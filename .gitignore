@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Generated output
+out.s
+
